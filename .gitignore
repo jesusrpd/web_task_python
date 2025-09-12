@@ -1,0 +1,3 @@
+.venv
+*.sqlite3
+/task_site/task_site/settings.py
